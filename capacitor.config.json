@@ -1,0 +1,9 @@
+{
+  "appId": "com.senzogram.app",
+  "appName": "Senzogram",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

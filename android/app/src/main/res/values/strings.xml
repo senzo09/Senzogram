@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Senzogram</string>
+    <string name="title_activity_main">Senzogram</string>
+    <string name="package_name">com.senzogram.app</string>
+    <string name="custom_url_scheme">com.senzogram.app</string>
+</resources>

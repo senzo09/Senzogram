@@ -1,0 +1,23 @@
+{
+  "name": "senzogram-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Senzogram cross-platform mobile app built with Capacitor",
+  "scripts": {
+    "copy:web": "node scripts/copy-web.mjs",
+    "sync": "npm run copy:web && cap sync",
+    "android:open": "cap open android",
+    "ios:open": "cap open ios",
+    "android:build": "npm run sync && cap build android",
+    "ios:build": "npm run sync && cap build ios",
+    "test": "python3 -m unittest discover -s tests -v"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.0.2",
+    "@capacitor/core": "8.0.2",
+    "@capacitor/ios": "8.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.0.2"
+  }
+}
